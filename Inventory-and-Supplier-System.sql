@@ -52,7 +52,7 @@ CREATE TABLE Category (
 INSERT INTO Category VALUES ('CAT01', 'Laptops and Computers', '1'),
 ('CAT02', 'Printers & Scanners', '13'),
 ('CAT03', 'Stationery', '22'),
-('CAT04', 'Computer Components	', '7');
+('CAT04', 'Computer Components', '7');
 
 SELECT *
 FROM Category;
